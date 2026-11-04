@@ -1,2 +1,48 @@
-# SOS-Student
-SOS Student - Full Stack Web Development Project
+# 🎓 SOS-Student
+
+## 📌 About the Project
+**SOS-Student** הוא אתר עזר לסטודנטים, שמרכז פתרונות פשוטים ומהירים לבעיות נפוצות במהלך התואר.
+
+האתר כולל מדריכים קצרים, טיפים שימושיים וקישורים לכלים חיצוניים, במטרה לחסוך זמן ולעזור לסטודנטים להתמודד עם אתגרים יומיומיים בלימודים.
+
+הפרויקט מפותח במסגרת קורס **Full-Stack Web Development** במרכז האקדמי לב (JCT).
+
+## 🗂️ Main Categories
+
+### 💻 SOS דיגיטלי
+- המרה, מיזוג, פיצול ודחיסה של קובצי PDF.
+- פתרונות לתקלות מחשב נפוצות.
+- קיצורי מקשים שימושיים.
+
+### 📚 SOS לימודים ותכנון
+- שיטות למידה והכנה למבחנים.
+- טיפים לשיפור הזיכרון והריכוז.
+- ניהול זמן, תכנון משימות והתמודדות עם דחיינות.
+
+### 🎒 SOS החיים בתואר
+- רשימות ציוד ליום לימודים ולמבחנים.
+- הכנה לתחילת סמסטר.
+- המלצות למקומות לימוד שקטים.
+
+## 🛠️ Technologies
+- HTML5
+- CSS3
+- Responsive Web Design
+- Flexbox
+- CSS Grid
+- Media Queries
+- Git & GitHub
+
+## 📱 Responsive Design
+האתר מתוכנן להתאים לגדלים שונים של מסכים, כולל מחשבים וטלפונים ניידים.
+
+## 📂 Project Documentation
+מסמך האפיון המפורט של הפרויקט נמצא כאן:
+
+[PRD - Project Requirements Document](docs/PRD.md)
+
+## 🚧 Project Status
+**In Development** - הפרויקט נמצא בשלבי תכנון ופיתוח.
+
+## 👩‍💻 Development Team
+הפרויקט מפותח על ידי נעמי ופנינת במסגרת קורס Full-Stack Web Development.
