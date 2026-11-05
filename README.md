@@ -10,14 +10,42 @@
 
 ## 📌 פרטי הפרויקט
 
-| פרט | מידע |
-| :--- | :--- |
-| שם המערכת | גלגל ההצלה לסטודנטים (SOS-Student) |
-| מסגרת | פרויקט א בקורס פיתוח אתרי אינטרנט, המרכז האקדמי לב |
-| מפתחות | נעמי ופנינת |
-| סוג המערכת | אתר תוכן סטטי, מרובה עמודים, בעברית ובכיווניות מימין לשמאל |
-| טכנולוגיות | שפת סימון דפים (HTML5), גיליונות עיצוב (CSS3), עיצוב רספונסיבי |
-| קוד דינמי | ללא JavaScript, ללא שרת וללא מסד נתונים |
+<div dir="rtl" align="right">
+<table dir="rtl">
+  <thead>
+    <tr>
+      <th align="right">פרט</th>
+      <th align="right">מידע</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td align="right">שם המערכת</td>
+      <td align="right">גלגל ההצלה לסטודנטים (SOS-Student)</td>
+    </tr>
+    <tr>
+      <td align="right">מסגרת</td>
+      <td align="right">פרויקט א בקורס פיתוח אתרי אינטרנט, המרכז האקדמי לב</td>
+    </tr>
+    <tr>
+      <td align="right">מפתחות</td>
+      <td align="right">נעמי ופנינת</td>
+    </tr>
+    <tr>
+      <td align="right">סוג המערכת</td>
+      <td align="right">אתר תוכן סטטי, מרובה עמודים, בעברית ובכיווניות מימין לשמאל</td>
+    </tr>
+    <tr>
+      <td align="right">טכנולוגיות</td>
+      <td align="right">שפת סימון דפים (HTML5), גיליונות עיצוב (CSS3), עיצוב רספונסיבי</td>
+    </tr>
+    <tr>
+      <td align="right">קוד דינמי</td>
+      <td align="right">ללא JavaScript, ללא שרת וללא מסד נתונים</td>
+    </tr>
+  </tbody>
+</table>
+</div>
 
 ## 🗂️ תוכן העניינים
 
@@ -43,15 +71,54 @@
 
 ## 🧭 מה אפשר למצוא באתר
 
-| תחום | מה מוצג בו? | קובץ |
-| :--- | :--- | :--- |
-| דף הבית | שלוש קטגוריות ראשיות, פתרונות פופולריים וטופס הצעת נושא חזותי | [`index.html`](index.html) |
-| עזרה דיגיטלית | מחשב איטי, חיסכון בסוללה ושחזור לשונית בדפדפן | [`digital.html`](pages/digital.html) |
-| מרכז קבצים | המרה, איחוד, פיצול ודחיסה של קובצי PDF באמצעות כלים חיצוניים | [`files.html`](pages/files.html) |
-| קיצורי מקשים | טבלאות לקיצורי כתיבה, דפדפן ומערכת ההפעלה | [`shortcuts.html`](pages/shortcuts.html) |
-| עזרה בלמידה | הכנה למבחן, שליפה עצמית, שיטת פיינמן ושיפור הריכוז | [`study.html`](pages/study.html) |
-| ניהול זמן | פומודורו, חלוקת זמן לבלוקים, מטריצת אייזנהאואר והתמודדות עם דחיינות | [`time.html`](pages/time.html) |
-| חיי התואר | צ׳קליסט למבחן, הכנה לסמסטר, ציוד ללימודים ומרחבי למידה | [`student-life.html`](pages/student-life.html) |
+<div dir="rtl" align="right">
+<table dir="rtl">
+  <thead>
+    <tr>
+      <th align="right">תחום</th>
+      <th align="right">מה מוצג בו?</th>
+      <th align="right">קובץ</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td align="right">דף הבית</td>
+      <td align="right">שלוש קטגוריות ראשיות, פתרונות פופולריים וטופס הצעת נושא חזותי</td>
+      <td align="right"><a href="index.html"><code>index.html</code></a></td>
+    </tr>
+    <tr>
+      <td align="right">עזרה דיגיטלית</td>
+      <td align="right">מחשב איטי, חיסכון בסוללה ושחזור לשונית בדפדפן</td>
+      <td align="right"><a href="pages/digital.html"><code>digital.html</code></a></td>
+    </tr>
+    <tr>
+      <td align="right">מרכז קבצים</td>
+      <td align="right">המרה, איחוד, פיצול ודחיסה של קובצי PDF באמצעות כלים חיצוניים</td>
+      <td align="right"><a href="pages/files.html"><code>files.html</code></a></td>
+    </tr>
+    <tr>
+      <td align="right">קיצורי מקשים</td>
+      <td align="right">טבלאות לקיצורי כתיבה, דפדפן ומערכת ההפעלה</td>
+      <td align="right"><a href="pages/shortcuts.html"><code>shortcuts.html</code></a></td>
+    </tr>
+    <tr>
+      <td align="right">עזרה בלמידה</td>
+      <td align="right">הכנה למבחן, שליפה עצמית, שיטת פיינמן ושיפור הריכוז</td>
+      <td align="right"><a href="pages/study.html"><code>study.html</code></a></td>
+    </tr>
+    <tr>
+      <td align="right">ניהול זמן</td>
+      <td align="right">פומודורו, חלוקת זמן לבלוקים, מטריצת אייזנהאואר והתמודדות עם דחיינות</td>
+      <td align="right"><a href="pages/time.html"><code>time.html</code></a></td>
+    </tr>
+    <tr>
+      <td align="right">חיי התואר</td>
+      <td align="right">צ׳קליסט למבחן, הכנה לסמסטר, ציוד ללימודים ומרחבי למידה</td>
+      <td align="right"><a href="pages/student-life.html"><code>student-life.html</code></a></td>
+    </tr>
+  </tbody>
+</table>
+</div>
 
 ### דוגמאות לרכיבי תוכן
 
@@ -86,19 +153,62 @@ http://127.0.0.1:5500/index.html
 
 ## טכנולוגיות ומימוש
 
-| טכנולוגיה או רכיב | השימוש באתר |
-| :--- | :--- |
-| שפת HTML5 | מבנה עמודים סמנטי, קישורים, טפסים, טבלאות ורשימות |
-| שפת CSS3 | צבעים, מרווחים, כרטיסיות, אנימציות ומצבי תצוגה |
-| פריסת Flexbox | יישור אזורי ניווט ורכיבים בשורה |
-| פריסת CSS Grid | מערכי כרטיסיות, פריסת תוכן ומטריצת אייזנהאואר |
-| שאילתות מדיה (Media Queries) | שינוי הפריסה לפי רוחב המסך |
-| מצב יעד באמצעות `:target` | פתיחת נושא נבחר ללא JavaScript |
-| בורר `:has()` | הדגשת הכרטיסייה שנבחרה והצגת תוכן תואם |
-| רכיב `video` | הצגת סרטון מקומי עם לחצני בקרה מובנים |
-| רכיב `iframe` | הטמעת סרטון למידה חיצוני |
-| רכיב `embed` | הצגת מסמך PDF בדף |
-| נגישות בסיסית | כותרות, תוויות, טקסט חלופי, קישור דילוג לתוכן ומצב מיקוד |
+<div dir="rtl" align="right">
+<table dir="rtl">
+  <thead>
+    <tr>
+      <th align="right">טכנולוגיה או רכיב</th>
+      <th align="right">השימוש באתר</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td align="right">שפת HTML5</td>
+      <td align="right">מבנה עמודים סמנטי, קישורים, טפסים, טבלאות ורשימות</td>
+    </tr>
+    <tr>
+      <td align="right">שפת CSS3</td>
+      <td align="right">צבעים, מרווחים, כרטיסיות, אנימציות ומצבי תצוגה</td>
+    </tr>
+    <tr>
+      <td align="right">פריסת Flexbox</td>
+      <td align="right">יישור אזורי ניווט ורכיבים בשורה</td>
+    </tr>
+    <tr>
+      <td align="right">פריסת CSS Grid</td>
+      <td align="right">מערכי כרטיסיות, פריסת תוכן ומטריצת אייזנהאואר</td>
+    </tr>
+    <tr>
+      <td align="right">שאילתות מדיה (Media Queries)</td>
+      <td align="right">שינוי הפריסה לפי רוחב המסך</td>
+    </tr>
+    <tr>
+      <td align="right">מצב יעד באמצעות <code>:target</code></td>
+      <td align="right">פתיחת נושא נבחר ללא JavaScript</td>
+    </tr>
+    <tr>
+      <td align="right">בורר <code>:has()</code></td>
+      <td align="right">הדגשת הכרטיסייה שנבחרה והצגת תוכן תואם</td>
+    </tr>
+    <tr>
+      <td align="right">רכיב <code>video</code></td>
+      <td align="right">הצגת סרטון מקומי עם לחצני בקרה מובנים</td>
+    </tr>
+    <tr>
+      <td align="right">רכיב <code>iframe</code></td>
+      <td align="right">הטמעת סרטון למידה חיצוני</td>
+    </tr>
+    <tr>
+      <td align="right">רכיב <code>embed</code></td>
+      <td align="right">הצגת מסמך PDF בדף</td>
+    </tr>
+    <tr>
+      <td align="right">נגישות בסיסית</td>
+      <td align="right">כותרות, תוויות, טקסט חלופי, קישור דילוג לתוכן ומצב מיקוד</td>
+    </tr>
+  </tbody>
+</table>
+</div>
 
 נקודות המעבר המרכזיות של האתר בקובץ העיצוב הן **950, 730 ו-480 פיקסלים**. קיימים גם כללים שמפחיתים אנימציות עבור מי שמעדיפים תנועה מופחתת.
 
@@ -132,21 +242,66 @@ SOS-Student/
 
 ### דף הבית
 
-| מחשב | אייפד | אייפון |
-| :---: | :---: | :---: |
-| ![דף הבית במחשב](docs/screenshots/home_computer.png) | ![דף הבית באייפד](docs/screenshots/home_ipad.jpeg) | ![דף הבית באייפון](docs/screenshots/home_iphone.jpeg) |
+<div dir="rtl" align="right">
+<table dir="rtl">
+  <thead>
+    <tr>
+      <th align="right">מחשב</th>
+      <th align="right">אייפד</th>
+      <th align="right">אייפון</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td align="right"><img src="docs/screenshots/home_computer.png" alt="דף הבית במחשב" /></td>
+      <td align="right"><img src="docs/screenshots/home_ipad.jpeg" alt="דף הבית באייפד" /></td>
+      <td align="right"><img src="docs/screenshots/home_iphone.jpeg" alt="דף הבית באייפון" /></td>
+    </tr>
+  </tbody>
+</table>
+</div>
 
 ### עזרה בלמידה
 
-| מחשב | אייפד | אייפון |
-| :---: | :---: | :---: |
-| ![עמוד SOS למידה במחשב](docs/screenshots/SOS%20Learning_computer.png) | ![עמוד SOS למידה באייפד](docs/screenshots/SOS%20Learning_ipad.jpeg) | ![עמוד SOS למידה באייפון](docs/screenshots/SOS%20Learning_iphone.jpeg) |
+<div dir="rtl" align="right">
+<table dir="rtl">
+  <thead>
+    <tr>
+      <th align="right">מחשב</th>
+      <th align="right">אייפד</th>
+      <th align="right">אייפון</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td align="right"><img src="docs/screenshots/SOS%20Learning_computer.png" alt="עמוד SOS למידה במחשב" /></td>
+      <td align="right"><img src="docs/screenshots/SOS%20Learning_ipad.jpeg" alt="עמוד SOS למידה באייפד" /></td>
+      <td align="right"><img src="docs/screenshots/SOS%20Learning_iphone.jpeg" alt="עמוד SOS למידה באייפון" /></td>
+    </tr>
+  </tbody>
+</table>
+</div>
 
 ### ניהול זמן: חלוקת זמן לבלוקים
 
-| מחשב | אייפד | אייפון |
-| :---: | :---: | :---: |
-| ![כרטיסיית חלוקת זמן לבלוקים במחשב](docs/screenshots/time_blocking_computer.png) | ![כרטיסיית חלוקת זמן לבלוקים באייפד](docs/screenshots/time_blocking_ipad.jpeg) | ![כרטיסיית חלוקת זמן לבלוקים באייפון](docs/screenshots/time_blocking_iphone.jpeg) |
+<div dir="rtl" align="right">
+<table dir="rtl">
+  <thead>
+    <tr>
+      <th align="right">מחשב</th>
+      <th align="right">אייפד</th>
+      <th align="right">אייפון</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td align="right"><img src="docs/screenshots/time_blocking_computer.png" alt="כרטיסיית חלוקת זמן לבלוקים במחשב" /></td>
+      <td align="right"><img src="docs/screenshots/time_blocking_ipad.jpeg" alt="כרטיסיית חלוקת זמן לבלוקים באייפד" /></td>
+      <td align="right"><img src="docs/screenshots/time_blocking_iphone.jpeg" alt="כרטיסיית חלוקת זמן לבלוקים באייפון" /></td>
+    </tr>
+  </tbody>
+</table>
+</div>
 
 צילומי המסך ממחישים את התאמת התוכן לרוחבי מסך שונים. אפשר לפתוח כל תמונה בנפרד דרך הקבצים בתיקיית התיעוד.
 
@@ -162,17 +317,54 @@ SOS-Student/
 
 גרסת האתר המוגשת מממשת את רכיבי הליבה של פרויקט א׳ באמצעות שפות HTML ו-CSS בלבד:
 
-| רכיב נדרש | המימוש באתר |
-| :--- | :--- |
-| מבנה אתר מרובה עמודים | דף בית ושישה עמודי משנה מקושרים |
-| ניווט וקישורים | קישורים פנימיים לנושאים וקישורים לשירותים חיצוניים |
-| טופס | בחירת קטגוריה והקלדת הצעה, ללא שליחה בפועל |
-| טבלאות ורשימות | טבלאות קיצורי מקשים וניהול זמן, מדריכים וצ׳קליסטים |
-| תמונות ומדיה | לוגו ואיורים, סרטון מקומי וסרטון חיצוני מוטמע |
-| קובץ מוטמע | תצוגת מסמך PDF עם קישור לפתיחה |
-| פריסה רספונסיבית | שימוש בפריסות Grid ו-Flexbox ובשאילתות מדיה |
-| הפרדת קוד ועיצוב | קובצי HTML נפרדים וגיליון CSS משותף |
-| שימוש ללא JavaScript | החלפת כרטיסיות נושא באמצעות `:target` וכללי CSS |
+<div dir="rtl" align="right">
+<table dir="rtl">
+  <thead>
+    <tr>
+      <th align="right">רכיב נדרש</th>
+      <th align="right">המימוש באתר</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td align="right">מבנה אתר מרובה עמודים</td>
+      <td align="right">דף בית ושישה עמודי משנה מקושרים</td>
+    </tr>
+    <tr>
+      <td align="right">ניווט וקישורים</td>
+      <td align="right">קישורים פנימיים לנושאים וקישורים לשירותים חיצוניים</td>
+    </tr>
+    <tr>
+      <td align="right">טופס</td>
+      <td align="right">בחירת קטגוריה והקלדת הצעה, ללא שליחה בפועל</td>
+    </tr>
+    <tr>
+      <td align="right">טבלאות ורשימות</td>
+      <td align="right">טבלאות קיצורי מקשים וניהול זמן, מדריכים וצ׳קליסטים</td>
+    </tr>
+    <tr>
+      <td align="right">תמונות ומדיה</td>
+      <td align="right">לוגו ואיורים, סרטון מקומי וסרטון חיצוני מוטמע</td>
+    </tr>
+    <tr>
+      <td align="right">קובץ מוטמע</td>
+      <td align="right">תצוגת מסמך PDF עם קישור לפתיחה</td>
+    </tr>
+    <tr>
+      <td align="right">פריסה רספונסיבית</td>
+      <td align="right">שימוש בפריסות Grid ו-Flexbox ובשאילתות מדיה</td>
+    </tr>
+    <tr>
+      <td align="right">הפרדת קוד ועיצוב</td>
+      <td align="right">קובצי HTML נפרדים וגיליון CSS משותף</td>
+    </tr>
+    <tr>
+      <td align="right">שימוש ללא JavaScript</td>
+      <td align="right">החלפת כרטיסיות נושא באמצעות <code>:target</code> וכללי CSS</td>
+    </tr>
+  </tbody>
+</table>
+</div>
 
 תכולת המימוש מבוססת על קובצי הפרויקט הסופיים. קבצים, שירותים ותצוגות שמקורם באתרי צד שלישי עשויים להתנהג אחרת בהתאם לדפדפן ולחיבור הרשת.
 

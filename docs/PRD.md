@@ -2,14 +2,42 @@
 
 **פרויקט א בקורס פיתוח אתרי אינטרנט | המרכז האקדמי לב | תשפ״ז**
 
-| שדה | ערך |
-| :--- | :--- |
-| שם המוצר | גלגל ההצלה של הסטודנטים (SOS-Student) |
-| סוג המסמך | אפיון מוצר המתאר את הגרסה שמומשה |
-| גרסה | 2.0 - תיעוד המימוש הקיים |
-| תאריך עדכון | 5 בנובמבר 2026 |
-| צוות | נעמי ופנינת |
-| סטטוס | גרסת הגשה סופית של פרויקט א׳ |
+<div dir="rtl" align="right">
+<table dir="rtl">
+  <thead>
+    <tr>
+      <th align="right">שדה</th>
+      <th align="right">ערך</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td align="right">שם המוצר</td>
+      <td align="right">גלגל ההצלה של הסטודנטים (SOS-Student)</td>
+    </tr>
+    <tr>
+      <td align="right">סוג המסמך</td>
+      <td align="right">אפיון מוצר המתאר את הגרסה שמומשה</td>
+    </tr>
+    <tr>
+      <td align="right">גרסה</td>
+      <td align="right">2.0 - תיעוד המימוש הקיים</td>
+    </tr>
+    <tr>
+      <td align="right">תאריך עדכון</td>
+      <td align="right">5 בנובמבר 2026</td>
+    </tr>
+    <tr>
+      <td align="right">צוות</td>
+      <td align="right">נעמי ופנינת</td>
+    </tr>
+    <tr>
+      <td align="right">סטטוס</td>
+      <td align="right">גרסת הגשה סופית של פרויקט א׳</td>
+    </tr>
+  </tbody>
+</table>
+</div>
 
 > המסמך מתאר את המוצר כפי שהוא ממומש בגרסת ההגשה: עמודים, תהליכי ניווט, רכיבי תוכן והחלטות עיצוב. זהו תיעוד של המוצר הקיים, לא תוכנית עבודה להמשך פיתוח.
 
@@ -67,15 +95,54 @@
 
 ### 2.2 תרחישי שימוש
 
-| צורך | מסלול באתר | תוצאה צפויה |
-| :--- | :--- | :--- |
-| המרת מסמך להגשה | דף הבית → עזרה דיגיטלית → מרכז קבצים | הסבר וקישור לשירות המרה חיצוני |
-| שחזור לשונית שנסגרה | דף הבית → עזרה דיגיטלית | הוראות קצרות לפי הנושא |
-| מציאת קיצור מקשים | דף הבית → עזרה דיגיטלית → קיצורי מקשים | טבלת קיצורים מחולקת לקטגוריות |
-| למידה לקראת מבחן | דף הבית → עזרה בלמידה | הצעות ללמידה, לשליפה עצמית ולהסבר בשיטת פיינמן |
-| בניית סדר יום | דף הבית → עזרה בלמידה → ניהול זמן | טבלאות דוגמה וסרטון על חלוקת זמן לבלוקים |
-| התארגנות למבחן | דף הבית → חיי התואר | צ׳קליסט אינטראקטיבי מקומי ומסמך PDF |
-| מציאת מקום ללמידה | דף הבית → חיי התואר | ארבע המלצות כלליות ומידע על שעות שיש לאמת |
+<div dir="rtl" align="right">
+<table dir="rtl">
+  <thead>
+    <tr>
+      <th align="right">צורך</th>
+      <th align="right">מסלול באתר</th>
+      <th align="right">תוצאה צפויה</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td align="right">המרת מסמך להגשה</td>
+      <td align="right">דף הבית → עזרה דיגיטלית → מרכז קבצים</td>
+      <td align="right">הסבר וקישור לשירות המרה חיצוני</td>
+    </tr>
+    <tr>
+      <td align="right">שחזור לשונית שנסגרה</td>
+      <td align="right">דף הבית → עזרה דיגיטלית</td>
+      <td align="right">הוראות קצרות לפי הנושא</td>
+    </tr>
+    <tr>
+      <td align="right">מציאת קיצור מקשים</td>
+      <td align="right">דף הבית → עזרה דיגיטלית → קיצורי מקשים</td>
+      <td align="right">טבלת קיצורים מחולקת לקטגוריות</td>
+    </tr>
+    <tr>
+      <td align="right">למידה לקראת מבחן</td>
+      <td align="right">דף הבית → עזרה בלמידה</td>
+      <td align="right">הצעות ללמידה, לשליפה עצמית ולהסבר בשיטת פיינמן</td>
+    </tr>
+    <tr>
+      <td align="right">בניית סדר יום</td>
+      <td align="right">דף הבית → עזרה בלמידה → ניהול זמן</td>
+      <td align="right">טבלאות דוגמה וסרטון על חלוקת זמן לבלוקים</td>
+    </tr>
+    <tr>
+      <td align="right">התארגנות למבחן</td>
+      <td align="right">דף הבית → חיי התואר</td>
+      <td align="right">צ׳קליסט אינטראקטיבי מקומי ומסמך PDF</td>
+    </tr>
+    <tr>
+      <td align="right">מציאת מקום ללמידה</td>
+      <td align="right">דף הבית → חיי התואר</td>
+      <td align="right">ארבע המלצות כלליות ומידע על שעות שיש לאמת</td>
+    </tr>
+  </tbody>
+</table>
+</div>
 
 ## 3. היקף ותכולה
 
@@ -225,15 +292,54 @@
 
 ## 6. התנהגויות מרכזיות ומגבלות
 
-| רכיב | התנהגות בפועל | מה אינו מתבצע |
-| :--- | :--- | :--- |
-| בחירת נושא | שינוי כתובת העמוד למזהה פנימי והצגת פתרון מתאים | אין סינון באמצעות JavaScript |
-| הדגשת כרטיסייה | עיצוב הכרטיסייה הפעילה באמצעות בוררי CSS | אין שמירת מצב במאגר נתונים |
-| טופס הצעת נושא | הזנת נתונים ואיפוס השדות בלחיצה | אין שליחה או שמירה |
-| צ׳קליסט | סימון פריטים בדף בזמן הגלישה | אין שימור לאחר רענון |
-| סרטון חלוקת זמן | נגינה ידנית עם בקרות הדפדפן | אין הפעלה אוטומטית בעת גלילה |
-| מסמך PDF | הצגה מוטמעת וקישור לפתיחה | אין יצירת מסמך חדש |
-| כלי המרה ופומודורו | פתיחת שירות חיצוני | אין ביצוע הפעולה בתוך האתר |
+<div dir="rtl" align="right">
+<table dir="rtl">
+  <thead>
+    <tr>
+      <th align="right">רכיב</th>
+      <th align="right">התנהגות בפועל</th>
+      <th align="right">מה אינו מתבצע</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td align="right">בחירת נושא</td>
+      <td align="right">שינוי כתובת העמוד למזהה פנימי והצגת פתרון מתאים</td>
+      <td align="right">אין סינון באמצעות JavaScript</td>
+    </tr>
+    <tr>
+      <td align="right">הדגשת כרטיסייה</td>
+      <td align="right">עיצוב הכרטיסייה הפעילה באמצעות בוררי CSS</td>
+      <td align="right">אין שמירת מצב במאגר נתונים</td>
+    </tr>
+    <tr>
+      <td align="right">טופס הצעת נושא</td>
+      <td align="right">הזנת נתונים ואיפוס השדות בלחיצה</td>
+      <td align="right">אין שליחה או שמירה</td>
+    </tr>
+    <tr>
+      <td align="right">צ׳קליסט</td>
+      <td align="right">סימון פריטים בדף בזמן הגלישה</td>
+      <td align="right">אין שימור לאחר רענון</td>
+    </tr>
+    <tr>
+      <td align="right">סרטון חלוקת זמן</td>
+      <td align="right">נגינה ידנית עם בקרות הדפדפן</td>
+      <td align="right">אין הפעלה אוטומטית בעת גלילה</td>
+    </tr>
+    <tr>
+      <td align="right">מסמך PDF</td>
+      <td align="right">הצגה מוטמעת וקישור לפתיחה</td>
+      <td align="right">אין יצירת מסמך חדש</td>
+    </tr>
+    <tr>
+      <td align="right">כלי המרה ופומודורו</td>
+      <td align="right">פתיחת שירות חיצוני</td>
+      <td align="right">אין ביצוע הפעולה בתוך האתר</td>
+    </tr>
+  </tbody>
+</table>
+</div>
 
 ### 6.1 פתרונות מבוססי CSS
 
@@ -278,25 +384,83 @@
 
 לתיעוד התוצר הסופי נבחרו שלושה אזורים מרכזיים באתר, וכל אחד מהם מוצג בצילום מסך מהמחשב, מהאייפד ומהאייפון. כך ניתן לראות כיצד אותה מערכת מסתדרת במסכים בגדלים שונים.
 
-| אזור באתר | מחשב | אייפד | אייפון |
-| :--- | :--- | :--- | :--- |
-| דף הבית | [`home_computer.png`](screenshots/home_computer.png) | [`home_ipad.jpeg`](screenshots/home_ipad.jpeg) | [`home_iphone.jpeg`](screenshots/home_iphone.jpeg) |
-| עזרה בלמידה | [`SOS Learning_computer.png`](screenshots/SOS%20Learning_computer.png) | [`SOS Learning_ipad.jpeg`](screenshots/SOS%20Learning_ipad.jpeg) | [`SOS Learning_iphone.jpeg`](screenshots/SOS%20Learning_iphone.jpeg) |
-| ניהול זמן: חלוקת זמן לבלוקים | [`time_blocking_computer.png`](screenshots/time_blocking_computer.png) | [`time_blocking_ipad.jpeg`](screenshots/time_blocking_ipad.jpeg) | [`time_blocking_iphone.jpeg`](screenshots/time_blocking_iphone.jpeg) |
+<div dir="rtl" align="right">
+<table dir="rtl">
+  <thead>
+    <tr>
+      <th align="right">אזור באתר</th>
+      <th align="right">מחשב</th>
+      <th align="right">אייפד</th>
+      <th align="right">אייפון</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td align="right">דף הבית</td>
+      <td align="right"><a href="screenshots/home_computer.png"><code>home_computer.png</code></a></td>
+      <td align="right"><a href="screenshots/home_ipad.jpeg"><code>home_ipad.jpeg</code></a></td>
+      <td align="right"><a href="screenshots/home_iphone.jpeg"><code>home_iphone.jpeg</code></a></td>
+    </tr>
+    <tr>
+      <td align="right">עזרה בלמידה</td>
+      <td align="right"><a href="screenshots/SOS%20Learning_computer.png"><code>SOS Learning_computer.png</code></a></td>
+      <td align="right"><a href="screenshots/SOS%20Learning_ipad.jpeg"><code>SOS Learning_ipad.jpeg</code></a></td>
+      <td align="right"><a href="screenshots/SOS%20Learning_iphone.jpeg"><code>SOS Learning_iphone.jpeg</code></a></td>
+    </tr>
+    <tr>
+      <td align="right">ניהול זמן: חלוקת זמן לבלוקים</td>
+      <td align="right"><a href="screenshots/time_blocking_computer.png"><code>time_blocking_computer.png</code></a></td>
+      <td align="right"><a href="screenshots/time_blocking_ipad.jpeg"><code>time_blocking_ipad.jpeg</code></a></td>
+      <td align="right"><a href="screenshots/time_blocking_iphone.jpeg"><code>time_blocking_iphone.jpeg</code></a></td>
+    </tr>
+  </tbody>
+</table>
+</div>
 
 תמונות תשעת המסכים מוצגות יחד גם [במסמך הראשי של הפרויקט](../README.md#-התאמה-למסכים-שונים-ותצוגת-הפרויקט).
 
 ## 9. דרישות לא פונקציונליות
 
-| תחום | אופן המימוש |
-| :--- | :--- |
-| שפה וכיווניות | עברית וכיווניות RTL לכל האתר; התאמות תצוגה לקיצורים ולשעות |
-| עיצוב רספונסיבי | שאילתות מדיה, פריסות Grid ו-Flexbox ורכיבי מדיה בעלי רוחב מותאם |
-| נגישות בסיסית | מבנה כותרות, תוויות טופס, טקסט חלופי, אפשרויות מיקוד וקישור דילוג לתוכן |
-| ביצועים והפעלה | קובצי אתר סטטיים ללא שרת יישומים וללא התקנת חבילות |
-| פרטיות | הטופס אינו שולח פרטים ואינו שומר מידע אישי |
-| תנועה מופחתת | תמיכה בהעדפת מערכת לצמצום אנימציות |
-| תחזוקתיות | הפרדה בין קוד העמודים, גיליון העיצוב וקובצי המדיה |
+<div dir="rtl" align="right">
+<table dir="rtl">
+  <thead>
+    <tr>
+      <th align="right">תחום</th>
+      <th align="right">אופן המימוש</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td align="right">שפה וכיווניות</td>
+      <td align="right">עברית וכיווניות RTL לכל האתר; התאמות תצוגה לקיצורים ולשעות</td>
+    </tr>
+    <tr>
+      <td align="right">עיצוב רספונסיבי</td>
+      <td align="right">שאילתות מדיה, פריסות Grid ו-Flexbox ורכיבי מדיה בעלי רוחב מותאם</td>
+    </tr>
+    <tr>
+      <td align="right">נגישות בסיסית</td>
+      <td align="right">מבנה כותרות, תוויות טופס, טקסט חלופי, אפשרויות מיקוד וקישור דילוג לתוכן</td>
+    </tr>
+    <tr>
+      <td align="right">ביצועים והפעלה</td>
+      <td align="right">קובצי אתר סטטיים ללא שרת יישומים וללא התקנת חבילות</td>
+    </tr>
+    <tr>
+      <td align="right">פרטיות</td>
+      <td align="right">הטופס אינו שולח פרטים ואינו שומר מידע אישי</td>
+    </tr>
+    <tr>
+      <td align="right">תנועה מופחתת</td>
+      <td align="right">תמיכה בהעדפת מערכת לצמצום אנימציות</td>
+    </tr>
+    <tr>
+      <td align="right">תחזוקתיות</td>
+      <td align="right">הפרדה בין קוד העמודים, גיליון העיצוב וקובצי המדיה</td>
+    </tr>
+  </tbody>
+</table>
+</div>
 
 ## 10. מבנה הקוד והנכסים
 
@@ -330,35 +494,115 @@ SOS-Student/
 
 הטבלה מרכזת את רכיבי פרויקט א׳ ואת הדרך שבה הם באים לידי ביטוי באתר הסופי.
 
-| נושא | מימוש בגרסה הסופית |
-| :--- | :--- |
-| עמודי HTML | שבעה דפים מקושרים בעלי מבנה סמנטי |
-| רכיבי קלט | טופס הצעת נושא ותיבות סימון לצ׳קליסטים |
-| ניווט פנימי | קישורים, פירורי לחם ובחירת פתרון באמצעות `:target` |
-| קישורים חיצוניים | שירותי המרת קבצים, טיימר למידה ותוכן וידאו |
-| טבלאות | קיצורי מקשים, לוח זמנים יומי ושבועי |
-| רשימות | הוראות עבודה, טיפים ורשימות הכנה למבחנים |
-| תמונות | לוגו, איורי קטגוריות ואייקונים |
-| וידאו | סרטון MP4 מקומי עם בקרי דפדפן והטמעת סרטון חיצוני |
-| קובץ מוטמע | מסמך PDF המופיע בעמוד חיי התואר |
-| CSS | עיצוב משותף, אנימציות, Flexbox, Grid ו-Media Queries |
-| התאמה למכשירים | פריסות המיועדות למחשב, טאבלט וטלפון |
-| ללא JavaScript | ניהול מצב הכרטיסיות באמצעות בוררי CSS בלבד |
+<div dir="rtl" align="right">
+<table dir="rtl">
+  <thead>
+    <tr>
+      <th align="right">נושא</th>
+      <th align="right">מימוש בגרסה הסופית</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td align="right">עמודי HTML</td>
+      <td align="right">שבעה דפים מקושרים בעלי מבנה סמנטי</td>
+    </tr>
+    <tr>
+      <td align="right">רכיבי קלט</td>
+      <td align="right">טופס הצעת נושא ותיבות סימון לצ׳קליסטים</td>
+    </tr>
+    <tr>
+      <td align="right">ניווט פנימי</td>
+      <td align="right">קישורים, פירורי לחם ובחירת פתרון באמצעות <code>:target</code></td>
+    </tr>
+    <tr>
+      <td align="right">קישורים חיצוניים</td>
+      <td align="right">שירותי המרת קבצים, טיימר למידה ותוכן וידאו</td>
+    </tr>
+    <tr>
+      <td align="right">טבלאות</td>
+      <td align="right">קיצורי מקשים, לוח זמנים יומי ושבועי</td>
+    </tr>
+    <tr>
+      <td align="right">רשימות</td>
+      <td align="right">הוראות עבודה, טיפים ורשימות הכנה למבחנים</td>
+    </tr>
+    <tr>
+      <td align="right">תמונות</td>
+      <td align="right">לוגו, איורי קטגוריות ואייקונים</td>
+    </tr>
+    <tr>
+      <td align="right">וידאו</td>
+      <td align="right">סרטון MP4 מקומי עם בקרי דפדפן והטמעת סרטון חיצוני</td>
+    </tr>
+    <tr>
+      <td align="right">קובץ מוטמע</td>
+      <td align="right">מסמך PDF המופיע בעמוד חיי התואר</td>
+    </tr>
+    <tr>
+      <td align="right">CSS</td>
+      <td align="right">עיצוב משותף, אנימציות, Flexbox, Grid ו-Media Queries</td>
+    </tr>
+    <tr>
+      <td align="right">התאמה למכשירים</td>
+      <td align="right">פריסות המיועדות למחשב, טאבלט וטלפון</td>
+    </tr>
+    <tr>
+      <td align="right">ללא JavaScript</td>
+      <td align="right">ניהול מצב הכרטיסיות באמצעות בוררי CSS בלבד</td>
+    </tr>
+  </tbody>
+</table>
+</div>
 
 ## 12. החלטות מוצר ומגבלות ידועות
 
 היקף הפרויקט מוגדר בהתאם לשלב הלימודי: האתר הוא **מרכז מידע ותוכן סטטי**, לא מערכת משתמשים עם שרת או מסד נתונים.
 
-| נושא | ההחלטה במוצר |
-| :--- | :--- |
-| טופס הצעת נושא | טופס חזותי: הכפתור מאפס את השדות ואינו שולח בקשה |
-| צ׳קליסטים | תיבות סימון לעבודה בדף הנוכחי ללא שמירת מצב לאחר רענון |
-| ניהול זמן | דוגמאות לשיטות ולוחות זמנים, ללא עריכת יומן אישי |
-| מדיה | נגן וידאו מקומי עם הפעלה ידנית וקישורים לתוכן חיצוני |
-| שירותי צד שלישי | ההמרה והטיימר מתבצעים באתרים חיצוניים, לא באתר עצמו |
-| מסמך PDF | הצגה מוטמעת לצד קישור נפרד לפתיחת הקובץ |
-| מרחבי לימוד | מידע שימושי על מקומות ושעות שעשויות להשתנות |
-| שימוש בכלי פיתוח | המימוש מוגבל לשפות HTML ו-CSS בהתאם לשלב א׳ |
+<div dir="rtl" align="right">
+<table dir="rtl">
+  <thead>
+    <tr>
+      <th align="right">נושא</th>
+      <th align="right">ההחלטה במוצר</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td align="right">טופס הצעת נושא</td>
+      <td align="right">טופס חזותי: הכפתור מאפס את השדות ואינו שולח בקשה</td>
+    </tr>
+    <tr>
+      <td align="right">צ׳קליסטים</td>
+      <td align="right">תיבות סימון לעבודה בדף הנוכחי ללא שמירת מצב לאחר רענון</td>
+    </tr>
+    <tr>
+      <td align="right">ניהול זמן</td>
+      <td align="right">דוגמאות לשיטות ולוחות זמנים, ללא עריכת יומן אישי</td>
+    </tr>
+    <tr>
+      <td align="right">מדיה</td>
+      <td align="right">נגן וידאו מקומי עם הפעלה ידנית וקישורים לתוכן חיצוני</td>
+    </tr>
+    <tr>
+      <td align="right">שירותי צד שלישי</td>
+      <td align="right">ההמרה והטיימר מתבצעים באתרים חיצוניים, לא באתר עצמו</td>
+    </tr>
+    <tr>
+      <td align="right">מסמך PDF</td>
+      <td align="right">הצגה מוטמעת לצד קישור נפרד לפתיחת הקובץ</td>
+    </tr>
+    <tr>
+      <td align="right">מרחבי לימוד</td>
+      <td align="right">מידע שימושי על מקומות ושעות שעשויות להשתנות</td>
+    </tr>
+    <tr>
+      <td align="right">שימוש בכלי פיתוח</td>
+      <td align="right">המימוש מוגבל לשפות HTML ו-CSS בהתאם לשלב א׳</td>
+    </tr>
+  </tbody>
+</table>
+</div>
 
 ## 13. מסמכי הפרויקט
 
