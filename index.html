@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html dir="rtl" lang="he">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1" name="viewport"/>
+<meta content="SOS-Student - בית. פתרונות פשוטים לבעיות של סטודנטים." name="description"/>
+<title>
+   בית | SOS-Student
+  </title>
+<link href="media/images/laptop.svg" rel="icon" type="image/svg+xml"/>
+<link href="css/style.css" rel="stylesheet"/>
+
+</head>
+<body class="page-home">
+<a class="skip-link" href="#main-content">
+   דילוג לתוכן
+  </a>
+<header class="site-header">
+<div class="container header-inner">
+<a aria-label="SOS-Student - דף הבית" class="brand" href="index.html">
+<span aria-hidden="true" class="brand-mark">
+      🎓
+     </span>
+<span dir="ltr">
+      SOS-Student
+     </span>
+</a>
+<span class="header-hint">
+     🎓 מדריך עזרה קליל לסטודנטים
+    </span>
+</div>
+</header>
+<main class="container home-main" id="main-content">
+<section class="hero">
+<h1>
+     נתקעת? יש פתרון!
+     <span aria-hidden="true" class="cap-pop">
+      🎓
+     </span>
+</h1>
+<p>
+     כל מה שצריך כדי לשרוד את התואר, במקום אחד.
+    </p>
+</section>
+<section aria-labelledby="home-category-heading" class="home-categories">
+<h2 id="home-category-heading">
+     במה נוכל לעזור לך?
+    </h2>
+<div class="cards-grid cols-3 home-grid">
+<a class="home-card tone-mint" href="pages/digital.html">
+<span class="illustration-box">
+<img alt="" height="66" src="media/images/laptop.svg" width="66"/>
+</span>
+<h3>
+       SOS דיגיטלי
+      </h3>
+<p>
+       קבצים, מחשב וקיצורים
+      </p>
+<span class="home-card-bottom">
+       לפתרונות מחשב וקבצים
+       <span aria-hidden="true" class="round-arrow">
+        ←
+       </span>
+</span>
+</a>
+<a class="home-card tone-lavender" href="pages/study.html">
+<span class="illustration-box">
+<img alt="" height="66" src="media/images/book.svg" width="66"/>
+</span>
+<h3>
+       SOS למידה
+      </h3>
+<p>
+       מבחנים, למידה וניהול זמן
+      </p>
+<span class="home-card-bottom">
+       לשיטות למידה וזמן
+       <span aria-hidden="true" class="round-arrow">
+        ←
+       </span>
+</span>
+</a>
+<a class="home-card tone-peach" href="pages/student-life.html">
+<span class="illustration-box">
+<img alt="" height="66" src="media/images/backpack.svg" width="66"/>
+</span>
+<h3>
+       SOS יומיומי בתואר
+      </h3>
+<p>
+       צ'קליסטים, סמסטר וקמפוס
+      </p>
+<span class="home-card-bottom">
+       לצ'קליסטים וקמפוס
+       <span aria-hidden="true" class="round-arrow">
+        ←
+       </span>
+</span>
+</a>
+</div>
+</section>
+<section aria-labelledby="popular-heading" class="popular-section">
+<h2 id="popular-heading">
+     פתרונות פופולריים
+    </h2>
+<div class="popular-grid">
+<a class="popular-card" href="pages/files.html">
+<span class="quick-emoji">
+       📄
+      </span>
+<span>
+<strong>
+        צריכה להמיר PDF?
+       </strong>
+<small>
+        כלי המרה ואיחוד קבצים
+       </small>
+</span>
+<span aria-hidden="true" class="quick-arrow">
+       ←
+      </span>
+</a>
+<a class="popular-card" href="pages/time.html">
+<span class="quick-emoji alt">
+       ⏰
+      </span>
+<span>
+<strong>
+        לא מצליחה להתרכז?
+       </strong>
+<small>
+        פומודורו וניהול זמן
+       </small>
+</span>
+<span aria-hidden="true" class="quick-arrow">
+       ←
+      </span>
+</a>
+</div>
+</section>
+<details class="suggest-disclosure" id="suggest">
+<summary>
+<span>
+      💡 יש בעיה שעוד לא מצאת לה פתרון?
+     </span>
+<span class="suggest-action">
+      להציע נושא +
+     </span>
+</summary>
+<form aria-label="טופס הצעת נושא להמחשה בלבד" class="suggest-form" id="suggest-form">
+<div class="form-field">
+<label for="suggest-category">
+       קטגוריה *
+      </label>
+<select id="suggest-category" name="category" required="">
+<option value="">
+        בחרי קטגוריה
+       </option>
+<option>
+        SOS דיגיטלי
+       </option>
+<option>
+        SOS למידה
+       </option>
+<option>
+        SOS יומיומי בתואר
+       </option>
+<option>
+        אחר
+       </option>
+</select>
+</div>
+<div class="form-field">
+<label for="suggest-text">
+       תיאור הנושא או הבעיה *
+      </label>
+<textarea id="suggest-text" name="description" placeholder="למשל: איך מסדרים תיקיות לקורסים?" required="" rows="3"></textarea>
+</div>
+
+<div class="form-actions">
+<button class="primary-button" type="reset">שליחת הצעה (הדגמה) ↗</button>
+<small>הכפתור מאפס שדות בלבד. לא נשלחים נתונים.</small>
+</div>
+
+<p class="form-demo-note">זהו טופס HTML להמחשה: לחיצה על הכפתור מרוקנת את השדות. אין שליחה, אימות נתונים או הודעת אישור אמיתית.</p></form>
+</details>
+<div aria-hidden="true" class="student-mascot">
+<img alt="" height="95" src="media/images/student-mascot.svg" width="108"/>
+</div>
+</main>
+<footer class="site-footer">
+<div class="container">
+    SOS-Student © | קצת פחות לחץ בתואר 💛
+   </div>
+</footer>
+</body>
+</html>

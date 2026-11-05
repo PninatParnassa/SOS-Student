@@ -1,0 +1,30 @@
+<svg
+    viewBox="0 0 80 80"
+    fill="none"
+    xmlns="http://www.w3.org/2000/svg" role="img"
+
+    aria-hidden="true"
+  >
+
+    <circle cx="40" cy="40" r="26" fill="#F3EFFC" />
+
+    <path
+      d="M18 52C26 50 36 52 40 54C44 52 54 50 62 52V28C54 26 44 28 40 30C36 28 26 26 18 28V52Z"
+      fill="#FFFFFF"
+      stroke="#8C68CD"
+      stroke-width="2.5"
+      stroke-linejoin="round"
+    />
+
+    <path d="M40 30V54" stroke="#8C68CD" stroke-width="2.5" />
+
+    <path d="M24 35C28 34 32 35 34 36" stroke="#8C68CD" stroke-width="1.75" stroke-linecap="round" stroke-opacity="0.7" />
+    <path d="M24 40C28 39 32 40 34 41" stroke="#8C68CD" stroke-width="1.75" stroke-linecap="round" stroke-opacity="0.7" />
+    <path d="M24 45C28 44 32 45 34 46" stroke="#C5B3E8" stroke-width="1.75" stroke-linecap="round" />
+
+    <path d="M46 36C48 35 52 34 56 35" stroke="#8C68CD" stroke-width="1.75" stroke-linecap="round" stroke-opacity="0.7" />
+    <path d="M46 41C48 40 52 39 56 40" stroke="#8C68CD" stroke-width="1.75" stroke-linecap="round" stroke-opacity="0.7" />
+    <path d="M46 46C48 45 52 44 56 45" stroke="#C5B3E8" stroke-width="1.75" stroke-linecap="round" />
+
+    <path d="M40 30V22L43 25L46 22V31" fill="#FFBD73" />
+  </svg>

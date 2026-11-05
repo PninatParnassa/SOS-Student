@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 140 140" role="img" aria-label="צ'קליסט צבעוני">
+<circle cx="70" cy="70" r="62" fill="#FFF2E6"/>
+<rect x="37" y="23" width="67" height="95" rx="10" fill="white" stroke="#F9923B" stroke-width="3"/>
+<rect x="53" y="16" width="35" height="14" rx="7" fill="#FFD9BC" stroke="#F9923B" stroke-width="2"/>
+<g stroke="#36BBAE" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" fill="none"><path d="m49 49 5 5 8-10"/><path d="m49 75 5 5 8-10"/><path d="m49 100 5 5 8-10"/></g>
+<g stroke="#D2D9E2" stroke-width="3" stroke-linecap="round"><path d="M71 51h20"/><path d="M71 77h20"/><path d="M71 102h16"/></g>
+</svg>
