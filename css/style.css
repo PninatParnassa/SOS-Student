@@ -138,6 +138,12 @@ body:has(#panel-browser:target) .topic-card[href="#panel-browser"] { border-colo
 body:has(#panel-compress:target) .topic-card[href="#panel-compress"] { border-color: var(--accent); background: var(--tone); box-shadow: 0 0 0 3px color-mix(in srgb,var(--accent) 16%,transparent); }
 body:has(#panel-eisenhower:target) .topic-card[href="#panel-eisenhower"] { border-color: var(--accent); background: var(--tone); box-shadow: 0 0 0 3px color-mix(in srgb,var(--accent) 16%,transparent); }
 body:has(#panel-exam:target) .topic-card[href="#panel-exam"] { border-color: var(--accent); background: var(--tone); box-shadow: 0 0 0 3px color-mix(in srgb,var(--accent) 16%,transparent); }
+
+/* Widen the content and spread shared header actions only on desktop-sized pointers. */
+@media (min-width:1200px) and (min-aspect-ratio:3/2) and (hover:hover) and (pointer:fine){
+  .container{width:min(100% - 48px,1520px)}
+  .site-header .header-inner.container{width:calc(100% - 48px);max-width:none}
+}
 body:has(#panel-feynman:target) .topic-card[href="#panel-feynman"] { border-color: var(--accent); background: var(--tone); box-shadow: 0 0 0 3px color-mix(in srgb,var(--accent) 16%,transparent); }
 body:has(#panel-focus:target) .topic-card[href="#panel-focus"] { border-color: var(--accent); background: var(--tone); box-shadow: 0 0 0 3px color-mix(in srgb,var(--accent) 16%,transparent); }
 body:has(#panel-merge:target) .topic-card[href="#panel-merge"] { border-color: var(--accent); background: var(--tone); box-shadow: 0 0 0 3px color-mix(in srgb,var(--accent) 16%,transparent); }
